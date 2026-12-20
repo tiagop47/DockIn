@@ -1,7 +1,5 @@
 # DockIn — Monorepositório
 
-Repositório de implementação do DockIn, organizado por componente. O backend inclui o catálogo de artigos da I023 e segue a arquitetura definida em m2.
-
 ## Organização do repositório
 
 | Diretório | Componente | Estado atual |
